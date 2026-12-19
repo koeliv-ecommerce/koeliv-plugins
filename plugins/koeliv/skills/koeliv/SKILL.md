@@ -8,10 +8,15 @@ description: Travailler avec les données d'une boutique suivie par Koeliv. À u
 Deux connecteurs, chacun son rôle :
 - **Koeliv** lit et modifie les comptes Google de la boutique : Google Ads (`ads_*`), Google Analytics 4 (`ga4_*`),
   Search Console (`gsc_*`), Merchant Center (`merchant_*`), et donne la fiche Koeliv de la boutique (`koeliv_*`).
+  Selon la boutique, il donne aussi, **en lecture seule** : ses bases **Airtable** (`airtable_*`) et ses comptes
+  publicitaires **Meta Ads** (`meta_*`, Facebook et Instagram). Ces outils n'apparaissent que s'ils sont branchés
+  pour la boutique et ouverts à la personne.
 - **Shopify**, le connecteur officiel de Shopify, couvre toute la boutique : ventes, commandes, produits, stock,
   clients, modifications comprises. Koeliv n'a aucun outil Shopify.
 
-Les comptes Google sont choisis par Koeliv d'après l'adresse e-mail connectée : la personne ne voit que sa boutique.
+Les comptes sont choisis par Koeliv d'après l'adresse e-mail connectée : la personne ne voit que sa boutique. Chaque
+personne a son propre accès : certaines sont en lecture seule ou ne voient que certains services. Un outil absent
+ou refusé pour cette raison n'est pas une panne : dites-le simplement.
 
 ## En début de conversation
 
@@ -32,6 +37,12 @@ Les comptes Google sont choisis par Koeliv d'après l'adresse e-mail connectée 
 - Croisez les sources quand la question le demande (ventes Shopify, trafic GA4, coût Ads), en signalant les écarts
   de définition plutôt que de les masquer.
 
+- Airtable : commencez par lister les bases et leurs tables, puis lisez seulement les champs utiles. Ce que la
+  boutique y range (catalogue, lancements, planning, stocks, contenus…) est décrit dans la fiche Koeliv
+  (`koeliv_contexte`) quand il l'est : suivez ce plan plutôt que de deviner le sens des tables.
+- Meta Ads : donnez la fenêtre d'attribution de chaque chiffre (par défaut 7 jours après clic et 1 jour après vue) ;
+  ces achats sont attribués par Meta, ils se recoupent avec ceux de Google et ne s'additionnent pas.
+
 ## Réconcilier les sources
 
 - Mêmes jours et même fuseau partout (vérifiez celui du compte Ads et de la propriété GA4) ; dites si les montants
@@ -43,7 +54,10 @@ Les comptes Google sont choisis par Koeliv d'après l'adresse e-mail connectée 
   pas des ventes en plus, rangées à la date du clic : les derniers jours se complètent encore.
 - **GA4** ne voit que les visiteurs qui acceptent les cookies : il sert au comportement sur le site et aux
   proportions, pas au chiffre d'affaires.
-- Rentabilité d'ensemble : dépense Google Ads face aux ventes Shopify. Entre campagnes : conversions Google, en
+- **Meta Ads** : achats et valeur attribués par Meta, à la fenêtre d'attribution du compte. Google et Meta revendiquent
+  souvent les mêmes commandes : ne les additionnez jamais pour obtenir des ventes.
+- Rentabilité d'ensemble : dépense publicitaire totale (Google Ads, plus Meta Ads s'il est branché) face aux ventes
+  Shopify. Entre campagnes : conversions Google, en
   relatif et sur 14 jours au moins. Marges et seuils viennent de la fiche ; s'ils manquent, dites-le au lieu d'en
   supposer.
 
