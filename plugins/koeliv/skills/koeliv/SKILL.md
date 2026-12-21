@@ -15,9 +15,8 @@ Les comptes Google sont choisis par Koeliv d'après l'adresse e-mail connectée 
 
 ## En début de conversation
 
-1. Lisez `koeliv_fiche` : objectifs, saisons, règles, feuille de route et recommandations validés avec Koeliv.
-   `koeliv_contexte` détaille un sujet (saisons, seuils, google-ads…), `koeliv_memoire` donne les constats,
-   décisions et actions récents. Tenez-en compte dans toutes les réponses.
+1. Lisez `koeliv_fiche` : activité, saisons, repères chiffrés et règles de la boutique. Tenez-en compte dans toutes
+   les réponses.
 2. Pour l'équipe Koeliv : chaque outil demande le client (argument `client`). Un client par conversation.
 
 ## Lire
@@ -43,7 +42,8 @@ Les comptes Google sont choisis par Koeliv d'après l'adresse e-mail connectée 
   pas des ventes en plus, rangées à la date du clic : les derniers jours se complètent encore.
 - **GA4** ne voit que les visiteurs qui acceptent les cookies : il sert au comportement sur le site et aux
   proportions, pas au chiffre d'affaires.
-- Rentabilité d'ensemble : dépense Google Ads face aux ventes Shopify. Entre campagnes : conversions Google, en
+- Rentabilité d'ensemble (MER) : ventes nettes Shopify ÷ toutes les dépenses publicitaires (Google, Meta, autres).
+  Demandez celles qui manquent ; sans elles, dites « MER incomplet ». Entre campagnes : conversions Google, en
   relatif et sur 14 jours au moins. Marges et seuils viennent de la fiche ; s'ils manquent, dites-le au lieu d'en
   supposer.
 
